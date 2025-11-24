@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix Solver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔢 Matrix Solver</h1>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label>Rows:</label>
+                <input type="number" id="rows" value="3" min="1" max="10">
+            </div>
+            <div class="control-group">
+                <label>Columns:</label>
+                <input type="number" id="cols" value="3" min="1" max="10">
+            </div>
+            <button onclick="createMatrix()">Create Matrix</button>
+            <button onclick="fillRandom()">Random Fill</button>
+            <button onclick="clearMatrix()">Clear</button>
+        </div>
+        
+        <div class="matrix-section">
+            <h2>Matrix Input</h2>
+            <div class="matrix-container" id="matrixContainer"></div>
+        </div>
+        
+        <div class="operations">
+            <button onclick="calculateDeterminant()">Determinant</button>
+            <button onclick="calculateTrace()">Trace</button>
+            <button onclick="transposeMatrix()">Transpose</button>
+            <button onclick="calculateInverse()">Inverse</button>
+            <button onclick="multiplyByScalar()">Multiply by Scalar</button>
+        </div>
+        
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
